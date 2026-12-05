@@ -9,8 +9,8 @@ Independent builder in Pignan, France. I'm not a professional developer — I le
 - **[Le Bureau](https://github.com/fernandesloic93-alt/le-bureau)** — An online quote and invoice tool for French tradespeople, with Factur-X e-invoicing readiness. Private beta; the source stays private (showcase only).
 - **Outil DCE** — Tender specification documents for building work, written with about 40 specialist agents, one per trade.
 - **[Studio Arc-en-ciel](https://studioarcenciel.com)** — Educational games for young children:
-  - [Mon Œuf Magique](https://github.com/fernandesloic93-alt/mon-oeuf-magique) (showcase)
-  - [Le Royaume des Licornes](https://github.com/fernandesloic93-alt/royaume-des-licornes) (showcase)
+  - [Mon Œuf Magique](https://github.com/fernandesloic93-alt/mon-oeuf-magique-showcase) (showcase)
+  - [Le Royaume des Licornes](https://github.com/fernandesloic93-alt/royaume-des-licornes-showcase) (showcase)
   - [Les Aventures de Caramel et Tao](https://github.com/fernandesloic93-alt/les-aventures-de-caramel-et-tao) (playable, open source)
 - **Parents Organisés** — Practical resources for parents.
 - **Newsletter Auto** — Newsletters drafted, laid out and checked with a team of agents.
