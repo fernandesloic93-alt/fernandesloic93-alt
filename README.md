@@ -12,6 +12,9 @@ Independent builder in Pignan, France. I'm not a professional developer — I le
   - [Mon Œuf Magique](https://github.com/fernandesloic93-alt/mon-oeuf-magique-showcase) (showcase)
   - [Le Royaume des Licornes](https://github.com/fernandesloic93-alt/royaume-des-licornes-showcase) (showcase)
   - [Les Aventures de Caramel et Tao](https://github.com/fernandesloic93-alt/les-aventures-de-caramel-et-tao) (playable, open source)
+- **L'ami des bêtes** — Apps for pet owners; the source stays private (showcase only):
+  - [Mon animal m'attend](https://github.com/fernandesloic93-alt/mon-animal-mattend-showcase) (showcase)
+  - [Chien en règle](https://github.com/fernandesloic93-alt/chien-en-regle-showcase) (showcase)
 - **Parents Organisés** — Practical resources for parents.
 - **Newsletter Auto** — Newsletters drafted, laid out and checked with a team of agents.
 - **A Shopify shop** — Run end to end by a team of AI agents, from product pages to ads. Nothing is published or spent without my approval.
