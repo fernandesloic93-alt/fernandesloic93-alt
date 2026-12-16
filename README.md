@@ -9,8 +9,8 @@ Independent builder in Pignan, France. I'm not a professional developer — I le
 - **[Le Bureau](https://github.com/fernandesloic93-alt/le-bureau)** — An online quote and invoice tool for French tradespeople, with Factur-X e-invoicing readiness. Private beta; the source stays private (showcase only).
 - **Outil DCE** — Tender specification documents for building work, written with about 40 specialist agents, one per trade.
 - **[Studio Arc-en-ciel](https://studioarcenciel.com)** — Educational games for young children:
-  - [Mon Œuf Magique](https://github.com/fernandesloic93-alt/mon-oeuf-magique-showcase) (showcase)
-  - [Le Royaume des Licornes](https://github.com/fernandesloic93-alt/royaume-des-licornes-showcase) (showcase)
+  - [Mon Œuf Magique](https://github.com/fernandesloic93-alt/mon-oeuf-magique-showcase) (showcase) — available on the App Store, version 1.0.15: [Télécharger sur l'App Store](https://apps.apple.com/fr/app/mon-%C5%93uf-magique/id6828786327)
+  - [Le Royaume des Licornes](https://github.com/fernandesloic93-alt/royaume-des-licornes-showcase) (showcase) — available on the App Store, version 1.0.8: [Télécharger sur l'App Store](https://apps.apple.com/fr/app/le-royaume-des-licornes/id6828786602)
   - [Les Aventures de Caramel et Tao](https://github.com/fernandesloic93-alt/les-aventures-de-caramel-et-tao) (playable, open source)
 - **L'ami des bêtes** — Apps for pet owners; the source stays private (showcase only):
   - [Mon animal m'attend](https://github.com/fernandesloic93-alt/mon-animal-mattend-showcase) (showcase)
@@ -21,7 +21,7 @@ Independent builder in Pignan, France. I'm not a professional developer — I le
 
 ## 🧪 Looking for testers / On cherche des testeurs
 
-We're looking for families to test Studio Arc-en-ciel games before release. Nous cherchons des familles pour tester les jeux du Studio Arc-en-ciel avant leur sortie : **[sign up / s'inscrire](https://studioarcenciel.com/testeurs/)**.
+We're looking for families to test Studio Arc-en-ciel games, especially the Android version still on invitation. Nous cherchons des familles pour tester les jeux du Studio Arc-en-ciel, notamment la version Android encore en test sur invitation : **[sign up / s'inscrire](https://studioarcenciel.com/testeurs/)**.
 
 ## How I work
 
